@@ -1,0 +1,23 @@
+#root {
+  margin: 0 auto;
+}
+
+main {
+  display: flex;
+  width: 90vw;
+  justify-content: space-between;
+  gap: 16px;
+  height: 90vh;
+  padding: 16px;
+}
+
+.column {
+  border: 1px solid black;
+  flex-grow: 1;
+  padding: 16px;
+}
+
+.task {
+  border: 1px solid black;
+  margin: 12px;
+}
